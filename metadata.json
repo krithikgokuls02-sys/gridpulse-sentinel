@@ -2,5 +2,7 @@
   "name": "GridPulse Sentinel",
   "description": "EV Fast-Charging & Regional Grid Load Data Science Console built in TypeScript and React.",
   "requestFramePermissions": [],
-  "majorCapabilities": []
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
